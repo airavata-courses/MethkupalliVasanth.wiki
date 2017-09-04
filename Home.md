@@ -8,6 +8,12 @@ JavaScript (Node.js)
 JAVA (Spark Java)
 PYTHON (Flask)
 
+## Architecture 
+
+![alt text](https://github.com/airavata-courses/MethkupalliVasanth/blob/master/Assignment-1/architecture-diagram/Arch.PNG)
+
+
+
 # Requirements:
 
 1. Install MongoDB, start the daemon mongod, which is essential for the microservices accessing the mongodb. Download the csv files from
