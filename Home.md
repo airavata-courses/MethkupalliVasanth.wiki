@@ -8,7 +8,7 @@ JavaScript (Node.js)
 JAVA (Spark Java)
 PYTHON (Flask)
 
-Requirements:
+# Requirements:
 
 1. Install MongoDB, start the daemon mongod, which is essential for the microservices accessing the mongodb. Download the csv files from
    > https://github.com/airavata-courses/MethkupalliVasanth/tree/master/Assignment-1/data-mongo. 
@@ -26,7 +26,7 @@ Create a database named bookstore in MongoDB cd into the mongo-db file directory
 
 
 
-Testing the Architecture and the individual microservices:
+## Testing the Architecture and the individual microservices:
 
 1. Clone the Repository 
 
@@ -41,7 +41,7 @@ You can test it at
 2. Before you access the microservices from the UI, start the individual microservices first.
 
 
-Running the node.js microservice
+### Running the node.js microservice
 
 1. Go to node-js-service folder and run the following command
 
@@ -55,7 +55,7 @@ Also, you can check this at
 
 Which shows us the database of books from the MongoDB
 
-Running the Spark Java microservice.
+### Running the Spark Java microservice.
 
 1. Go to the java spark folder in the repository and run the following maven commands
 > mvn clean install package
@@ -67,7 +67,8 @@ Running the Spark Java microservice.
 You can check the functioning of the the microservice from the orchestrator. Or use the link below
 http://localhost:4567/hello/vasanth
 
-Running the Python Flask microservice
+### Running the Python Flask microservice
+
 1. We need to install flask-pymongo. Activate your virtual environment and run the following commands.
 
 > $ pip install Flask-PyMongo
@@ -82,7 +83,7 @@ Check the functioning of the microservice from the orchestrator or use the link
 
 
 
-References
+## References
 
     i. https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask
     ii. http://sparkjava.com/documentation
