@@ -9,7 +9,7 @@ Architecture:
 ![Description](https://github.com/airavata-courses/MethkupalliVasanth/blob/Assignment-2/Assignment-2/architecture-diagram/Architecture.PNG)
 
 
-By hitting ![alt text](https://129.114.104.38:20000)
+By hitting [App-Hosted](129.114.104.38:20000)
 
 We can access the gateway, which gives us access to the RabbitMQ queue which can be instantiated, by which the other microservices can consume from it.
 
