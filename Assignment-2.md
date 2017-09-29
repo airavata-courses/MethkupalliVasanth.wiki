@@ -4,6 +4,11 @@
 * Continuous integration using Jenkins- Enabled
 * Testing the docker containers and the scripts - Done.
 
+Architecture:
+
+![Description](https://github.com/airavata-courses/MethkupalliVasanth/blob/Assignment-2/Assignment-2/architecture-diagram/Architecture.PNG)
+
+
 By hitting 
 > ![alt text](129.114.104.38:20000)
 
