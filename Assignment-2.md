@@ -2,4 +2,12 @@
 * Dockerizing the microservices- Done
 * Creating an Instance on Jetstream and linking it to Jenkins - Done
 * Continuous integration using Jenkins- Enabled
-* Testing the docker containers and the scripts - Yet to be done.
+* Testing the docker containers and the scripts - Done.
+
+By hitting [Gateway](129.114.104.38:20000) we can access the gateway, which gives us access to the RabbitMQ queue which can be instantiated, by which the other microservices can consume from it.
+
+[RabbitMQ](129.114.104.38:15672), gives access to the admin dashboard of RabbitMQ, which shows us all the queues created and the consumers associated with it.
+
+access to it, user:password guest:guest.
+
+Currently, have implemented simple RPC calls in three different microservices and their associated terminal outputs have been displayed as logs, after discussing with the Professor.[RabbitMQ](129.114.104.38:15672)
