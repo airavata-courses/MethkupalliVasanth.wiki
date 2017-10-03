@@ -4,6 +4,12 @@ Currently looking at the implementation presented here.
 
 https://github.com/airavata-courses/spring17-devops/wiki/code-structure-and-build-Instructions
 
+Jira for the task:
+
+https://issues.apache.org/jira/browse/AIRAVATA-2529
+
+Also a sub-task has been created for the next Assignment. Assignment-4.
+
 It is observed that Terraform performs orchestration on AWS with the credentials, currently proposing to work on Jetstream cloud in the same mentioned in the above link. 
 
 Would like to confirm more on the direction before implementing it.
