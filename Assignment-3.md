@@ -22,7 +22,13 @@ However, terraform though having use cases similar to that of ansible+aws, is be
 
 Made changes to the Terraform scripts to interact with the Openstack UI, for provisioning the VM and its desired properties. Changed security group settings to open more ports for next phase of my work, where ansible scripts can be run and we need not worry about the security group settings.
 
+
 Before running the scripts, make sure that opencli has been setup and enabled on the host machine.
+
+Git clone the below repository
+
+https://github.com/airavata-courses/MethkupalliVasanth/tree/Assignment-3
+
 
 By using the two commands mentioned below we can create instances on the cloud with the desired properties, which can be modified :
 
@@ -35,3 +41,7 @@ Also, we need to make sure we have the right credentials to openstack to access 
 Looked at the below mentioned link to understand the port numbers to open for the security group settings to be modified. Also, looked at the ansible scripts developed under the dev branch for this.
 
 > https://gist.github.com/nachivpn/55473f06164b28590f63
+
+# Future Work(Assignment-4):
+
+Would like to write terraform scripts which can be used as Infrastructure Provisioning on various clouds along with ansible. After doing that, we can 
