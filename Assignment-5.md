@@ -1,0 +1,1 @@
+Currently working on refactoring the dev-tools ansible scripts, to factor out the production code for deploying airavata. Will be adding a Jetstream/OpenStack use case for the user to deploy the entire Airavata working components. This is a work in progress and need some time for it to move into production.
