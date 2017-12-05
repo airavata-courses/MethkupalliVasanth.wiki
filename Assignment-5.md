@@ -10,7 +10,8 @@ Instead we go with using the cloud.yml file mentioned below, a sample included i
 However, after filling the values in the clouds.yaml file we need to use vault for securing it. Following are the commands that need to be run, for encrypting the file, we will be using vault by ansible to achieve that. It has to be remembered that encryption can be performed on few sets of file formats like .yml and .json files only.
 
 
-Jira for the Issue: https://issues.apache.org/jira/browse/AIRAVATA-2575
+### Jira for the Issue: 
+https://issues.apache.org/jira/browse/AIRAVATA-2575
 
-Git Push Repository for the code and changes to Eric Coulter's Code:
+### Git Push Repository for the code and changes to Eric Coulter's Code:
 https://github.com/airavata-courses/MethkupalliVasanth/tree/Assignment-5/airavata-vms
