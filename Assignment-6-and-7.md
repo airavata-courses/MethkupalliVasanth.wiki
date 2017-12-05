@@ -7,10 +7,12 @@ In order to achieve the above I have identified some of the roles in which these
 Currently,
 1. Zookeeper
 2. RabbitMQ
-are the two services which I have identified on the which the above changes can be applied. Will upload the code, making a fork from the dev-tools/ansible and make relevant changes for the above required.
 
-## Jira: https://issues.apache.org/jira/browse/AIRAVATA-2602
 
-## Code Pull Request: https://github.com/MethkupalliVasanth/airavata/tree/master/dev-tools/ansible
+These are the two services which I have identified on the which the above changes can be applied. Will upload the code, making a fork from the dev-tools/ansible and make relevant changes for the above required.
+
+### Jira: https://issues.apache.org/jira/browse/AIRAVATA-2602
+
+### Code Pull Request: https://github.com/MethkupalliVasanth/airavata/tree/master/dev-tools/ansible
 
 Currently, yet to push the changes in code. Will do so, changes can be observed in the above link.
