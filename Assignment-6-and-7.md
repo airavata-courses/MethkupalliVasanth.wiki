@@ -1,4 +1,4 @@
-# Assignment 6 and 7, update to Dev-tools/Ansible scripts
+# Assignment 6 and 7 update to Ansible scripts in dev-tools
 
 In extension to the previous Assignment, hoping to make changes to Ansible Scripts so as to look for the roles/services in the target vms which have been pre-installed so as to avoid re installing the services. 
 
