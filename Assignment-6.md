@@ -15,4 +15,3 @@ These are the two services which I have identified on the which the above change
 
 **Code Pull Request: https://github.com/MethkupalliVasanth/airavata/pull/1**
 
-Currently, yet to push the changes in code. Will do so, changes can be observed in the above link.
