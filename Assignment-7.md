@@ -14,5 +14,3 @@ These are the two services which I have identified on the which the above change
 **Jira: https://issues.apache.org/jira/browse/AIRAVATA-2602**
 
 **Code Pull Request: https://github.com/MethkupalliVasanth/airavata/tree/master/dev-tools/ansible**
-
-Currently, yet to push the changes in code. Will do so, changes can be observed in the above link.
